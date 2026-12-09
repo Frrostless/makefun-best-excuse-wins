@@ -6,9 +6,9 @@ missed deadline, specific and sayable out loud, with the laugh coming from
 the sharp turn at the end rather than a stock phrase.
 """
 
-OPENING = "I meant to send it at nine, but my calendar app said "
-MIDDLE = "'no events today' with such confidence "
-PUNCHLINE = "that I believed it."
+OPENING = "I was on schedule until my neighbor's dog escaped, "
+MIDDLE = "and legally I am now "
+PUNCHLINE = "its emergency contact."
 
 LINE = OPENING + MIDDLE + PUNCHLINE
 
