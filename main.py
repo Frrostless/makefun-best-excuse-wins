@@ -6,9 +6,9 @@ missed deadline, specific and sayable out loud, with the laugh coming from
 the sharp turn at the end rather than a stock phrase.
 """
 
-OPENING = "I missed the deadline because my cat sat on my laptop, "
-MIDDLE = "opened 400 tabs, and somehow ordered a pizza "
-PUNCHLINE = "I felt obliged to wait for."
+OPENING = "My alarm went off, I negotiated with it "
+MIDDLE = "like a hostage situation, and we both agreed "
+PUNCHLINE = "the deadline could wait."
 
 LINE = OPENING + MIDDLE + PUNCHLINE
 
